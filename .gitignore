@@ -20,10 +20,17 @@ env/
 .idea/
 .DS_Store
 
+# --- Obsidian (vault de contexto/notas) ---
+# Config local do app (workspace, plugins, cache) não deve ir pro repo;
+# as notas .md do vault continuam versionadas normalmente.
+.obsidian/
+
 # --- Bancos de Dados ---
 # Se estiver usando SQLite, não suba o arquivo do banco a menos que necessário
 *.sqlite3
 *.sqlite3-journal
+*.csv
+database/
 
 # --- Logs e Arquivos temporários ---
 *.log
